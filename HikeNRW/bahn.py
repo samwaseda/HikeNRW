@@ -132,9 +132,7 @@ class Bahn:
     def get_schedule(self, html=True):
         if html:
             return (
-                "<ol>"
-                + "\n".join([f"<li>{s}</li>" for s in self.container])
-                + "</ol>"
+                "<ol>" + "\n".join([f"<li>{s}</li>" for s in self.container]) + "</ol>"
             )
         else:
             return "\n".join(self.container)

@@ -49,13 +49,13 @@ An 00:30 Example, platform 1
 """
         results = get_all_data(itinerary)
 
-        self.assertEqual(results["dep_station"].tolist(), ["Düsseldorf Hbf", "Somewhere"])
+        self.assertEqual(
+            results["dep_station"].tolist(), ["Düsseldorf Hbf", "Somewhere"]
+        )
         self.assertEqual(results["arr_station"].tolist(), ["Somewhere", "Example"])
         self.assertEqual(results["dep_platform"].tolist(), ["4", "2"])
         self.assertEqual(results["arr_platform"].tolist(), ["unknown", "1"])
-        self.assertEqual(
-            results["arr_time"].iloc[0].date().isoformat(), "2027-01-01"
-        )
+        self.assertEqual(results["arr_time"].iloc[0].date().isoformat(), "2027-01-01")
         self.assertLess(results["dep_time"].iloc[1], results["arr_time"].iloc[1])
 
     def test_get_date_rejects_missing_or_ambiguous_dates(self):

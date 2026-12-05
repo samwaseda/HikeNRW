@@ -29,9 +29,13 @@ def get_description(bahn_message, komoot_message, comment=None):
             )
             < 0.7
         ):
-            result["warning"] = "It looks like the name of the train station does not match"
+            result["warning"] = (
+                "It looks like the name of the train station does not match"
+            )
     except:
-        result["warning"] = "Failed to check train station, maybe there is no station nearby"
+        result["warning"] = (
+            "Failed to check train station, maybe there is no station nearby"
+        )
     meeting_time = round_time(bahn["starting_time"] - timedelta(minutes=5), 15)
     if komoot["total_duration"] > timedelta(hours=4):
         buffer_time = timedelta(hours=1)

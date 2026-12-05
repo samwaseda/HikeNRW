@@ -37,9 +37,7 @@ def send_message(data_dict, bot, message):
         with open("bot.log", "a") as f:
             f.write("Input:\n" + description["text"] + "\n")
         print(description["text"])
-        bot.send_message(
-            message.chat.id, "You can use the following text for ChatGPT"
-        )
+        bot.send_message(message.chat.id, "You can use the following text for ChatGPT")
         bot.send_message(message.chat.id, description["text"])
         if "img" in description:
             with open(description["img"], "rb") as photo:
