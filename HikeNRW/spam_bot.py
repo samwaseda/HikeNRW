@@ -23,9 +23,11 @@ def has_telegram_link(message):
 
 
 def notify_admins(bot, message, admins, details):
+    spam_message = message.text or message.caption or "[No text or caption]"
     notification = (
         f"Spam moderation in {message.chat.title} (chat ID: {message.chat.id}).\n"
-        f"User ID: {message.from_user.id}\n{details}"
+        f"User ID: {message.from_user.id}\n"
+        f"Message: {spam_message}\n{details}"
     )
     delivered = False
     for admin in admins:
