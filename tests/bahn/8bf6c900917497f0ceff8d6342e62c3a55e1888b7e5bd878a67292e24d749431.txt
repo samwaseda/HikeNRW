@@ -1,0 +1,15 @@
+Düsseldorf Hbf → Hagen-Wehringhausen
+01.02.2026  
+
+RE4 (26413)
+To Dortmund Hbf
+From 10:41 Düsseldorf Hbf, Platform 7
+To 11:12 Schwelm, Platform 3
+
+S8
+To Hagen Hbf
+From 11:21 Schwelm, Platform 1
+To 11:40 Hagen-Wehringhausen, Platform 1
+
+View journey:
+https://int.bahn.de/en/buchung/start?vbid=25de3606%2D5ff1%2D4135%2D95c3%2D361c9dd05a8c

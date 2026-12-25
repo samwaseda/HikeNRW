@@ -1,0 +1,14 @@
+Düsseldorf Hbf → Bingen(Rhein) Hbf
+Sun 12.07.2026
+
+RE5 (28507)
+To Koblenz Hbf
+From 07:58 Düsseldorf Hbf, Platform 16
+To 09:42 Koblenz Hbf, Platform 2
+
+RE17 (29653)
+To Kaiserslautern Hbf
+From 10:03 Koblenz Hbf, Platform 1
+To 10:42 Bingen(Rhein) Hbf, Platform 202
+
+View journey: https://int.bahn.de/en/buchung/start?vbid=e054a3e6-adea-4a01-b42f-75f5b925e86b

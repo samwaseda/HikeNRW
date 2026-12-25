@@ -1,0 +1,14 @@
+Düsseldorf Hbf → Leutesdorf(Rhein)
+dim. 07.12.2025
+
+RE 5 (28509)
+To Koblenz Hbf
+From 08:58 Düsseldorf Hbf, Platform 16
+To 09:25 Köln Messe/Deutz, Platform 8
+
+RB 27 (10615)
+To Koblenz Hbf
+From 09:42 Köln Messe/Deutz, Platform 4
+To 10:52 Leutesdorf(Rhein), Platform 1
+
+View journey: https://int.bahn.de/en/buchung/start?vbid=f13b242f-cd99-45fc-9076-ddf4359f1be2

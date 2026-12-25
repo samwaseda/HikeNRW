@@ -1,0 +1,15 @@
+Düsseldorf Hbf → Wissen(Sieg)
+09.08.2026  
+
+RE1 (26810)
+To Aachen Hbf
+From 9:40 Düsseldorf Hbf, Platform 16
+To 10:07 Köln Messe/Deutz, Platform 8
+
+RE9 (10911)
+To Siegen Hbf
+From 10:24 Köln Messe/Deutz, Platform 4
+To 11:23 Wissen(Sieg), Platform 601
+
+View journey:
+https://int.bahn.de/en/buchung/start?vbid=067e475a%2Db2bf%2D4fcb%2D9c27%2D72eff6e69c77

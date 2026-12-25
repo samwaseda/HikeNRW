@@ -1,0 +1,14 @@
+Düsseldorf Hbf → Nideggen-Brück
+dim. 30.08.2026
+
+RE1 (26810)
+To Aachen Hbf
+From 09:44 Düsseldorf Hbf, Platform 4
+To 10:40 Düren, Platform 1
+
+RB21 (90808)
+To Heimbach (Eifel)
+From 11:20 Düren, Platform 4a
+To 11:52 Nideggen-Brück
+
+View journey: https://int.bahn.de/en/buchung/start?vbid=32a23bb8-2b6a-47d8-9a51-22803e80c3e3

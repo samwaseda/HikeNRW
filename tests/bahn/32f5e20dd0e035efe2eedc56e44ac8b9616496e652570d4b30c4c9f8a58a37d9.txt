@@ -1,0 +1,9 @@
+Düsseldorf Hbf → Kettwig
+dim. 02.08.2026
+
+S6
+To Essen Hbf
+From 14:30 Düsseldorf Hbf, Platform 14
+To 14:56 Kettwig, Platform 2
+
+View journey: https://int.bahn.de/en/buchung/start?vbid=9ed5e4b7-865f-4e5a-b039-872eb5d28f15

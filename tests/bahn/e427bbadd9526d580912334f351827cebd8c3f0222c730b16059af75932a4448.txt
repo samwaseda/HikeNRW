@@ -1,0 +1,15 @@
+Düsseldorf Hbf → Hagen-Westerbauer
+11.10.2026  
+
+RE13 (20073)
+To Hamm(Westf)Hbf
+From 10:12 Düsseldorf Hbf, Platform 7
+To 10:42 Schwelm, Platform 3
+
+S9
+To Hagen Hbf
+From 10:53 Schwelm, Platform 1
+To 11:07 Hagen-Westerbauer, Platform 1
+
+View journey:
+https://int.bahn.de/en/buchung/start?vbid=c1183ccb%2D7c96%2D4e4b%2Dba80%2D53238cb59916

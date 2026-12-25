@@ -1,0 +1,9 @@
+Düsseldorf Hbf → Kettwig
+dim. 19.04.2026
+
+S6
+To Essen Hbf
+From 14:30 Düsseldorf Hbf, Platform 14
+To 14:56 Kettwig, Platform 2
+
+View journey: https://int.bahn.de/en/buchung/start?vbid=cfc78e47-206a-429a-9ee4-3b8452170614

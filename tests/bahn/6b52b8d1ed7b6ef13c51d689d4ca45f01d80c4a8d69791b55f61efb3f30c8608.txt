@@ -1,0 +1,15 @@
+Düsseldorf Hbf → Gerresheim Rathaus, Düsseldorf
+03.06.2026  
+
+S8
+To Düsseldorf-Gerresheim
+From 18:10 Düsseldorf Hbf, Platform 13
+To 18:15 Düsseldorf-Gerresheim, Platform 3
+
+U73
+To Uni Ost/Botanischer Garten, Düsseldorf
+From 18:18 Gerresheim S-Bahnhof, Düsseldorf
+To 18:25 Gerresheim Rathaus, Düsseldorf
+
+View journey:
+https://int.bahn.de/en/buchung/start?vbid=5da972d6%2Db43d%2D4667%2Dab9f%2Df3b7d23aff13

@@ -1,0 +1,14 @@
+Düsseldorf Hbf → Bad Ems
+dim. 16.08.2026
+
+RE5 (28509)
+To Koblenz Hbf
+From 08:58 Düsseldorf Hbf, Platform 16
+To 10:42 Koblenz Hbf, Platform 2
+
+RE25 (4285)
+To Gießen
+From 10:57 Koblenz Hbf, Platform 8
+To 11:15 Bad Ems, Platform 2
+
+View journey: https://int.bahn.de/en/buchung/start?vbid=0e0d8144-31d8-408b-8ff3-08633a4b9a2d
