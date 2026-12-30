@@ -3,6 +3,7 @@ from pathlib import Path
 from string import Template
 
 from HikeNRW.HikeNRW.bahn import get_all_data, Bahn, get_train_stations
+from HikeNRW.HikeNRW.calendar_invite import create_calendar_invite
 from HikeNRW.HikeNRW.komoot import get_komoot_dict
 from HikeNRW.HikeNRW.tools import round_time, similar
 from HikeNRW.HikeNRW.upload_gpx import upload
@@ -48,6 +49,7 @@ def get_description(bahn_message, komoot_message, comment=None):
         + bahn["arrival_time"]
         + buffer_time
     )
+    return_time = round_time(r_time, 30)
     with open(Path(__file__).with_name("event_description.txt"), "r") as f:
         event_description = Template(f.read())
     gpx_url = upload(
@@ -87,4 +89,16 @@ def get_description(bahn_message, komoot_message, comment=None):
     )
     if comment is not None:
         result["text"] += comment
+    result["calendar_invite"] = create_calendar_invite(
+        title=komoot["name"],
+        start_time=meeting_time,
+        end_time=return_time,
+        location=bahn["meeting_point"],
+        description=(
+            f"Komoot: {komoot['url']}\n"
+            f"Train schedule:\n{bahn['train_schedule']}\n"
+            f"GPX track: {gpx_url}"
+        ),
+        event_id=komoot["id"],
+    )
     return result

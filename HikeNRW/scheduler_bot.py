@@ -1,8 +1,11 @@
+from collections import defaultdict
+from datetime import datetime, timedelta
+from io import BytesIO
+
 # This example show how to use inline keyboards and process button presses
 import telebot
+
 from HikeNRW.HikeNRW.event import get_description
-from datetime import datetime, timedelta
-from collections import defaultdict
 
 last_communication = datetime.now()
 data_dict = defaultdict(dict)
@@ -39,6 +42,13 @@ def send_message(data_dict, bot, message):
         print(description["text"])
         bot.send_message(message.chat.id, "You can use the following text for ChatGPT")
         bot.send_message(message.chat.id, description["text"])
+        if "calendar_invite" in description:
+            calendar_file = BytesIO(description["calendar_invite"].encode("utf-8"))
+            bot.send_document(
+                message.chat.id,
+                calendar_file,
+                visible_file_name="load_to_calendar.ics",
+            )
         if "img" in description:
             with open(description["img"], "rb") as photo:
                 bot.send_photo(message.chat.id, photo)
