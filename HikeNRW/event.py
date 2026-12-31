@@ -87,6 +87,7 @@ def get_description(bahn_message, komoot_message, comment=None):
         gpx_file=gpx_url,
         komoot_link=komoot["url"],
     )
+    result["event_name"] = komoot["name"]
     if comment is not None:
         result["text"] += comment
     result["calendar_invite"] = create_calendar_invite(

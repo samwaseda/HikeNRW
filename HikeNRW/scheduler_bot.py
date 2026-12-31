@@ -44,10 +44,16 @@ def send_message(data_dict, bot, message):
         bot.send_message(message.chat.id, description["text"])
         if "calendar_invite" in description:
             calendar_file = BytesIO(description["calendar_invite"].encode("utf-8"))
+            event_name = "".join(
+                character
+                for character in description["event_name"]
+                if character.isalnum() or character.isspace()
+            )
+            event_name = " ".join(event_name.split())
             bot.send_document(
                 message.chat.id,
                 calendar_file,
-                visible_file_name="load_to_calendar.ics",
+                visible_file_name=f"{event_name}.ics",
             )
         if "img" in description:
             with open(description["img"], "rb") as photo:
